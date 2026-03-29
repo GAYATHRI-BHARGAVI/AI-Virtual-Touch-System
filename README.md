@@ -1,3 +1,4 @@
+
 # 🖐️ AI Virtual Touch Interface
 
 An AI-powered system that enables **touchless interaction on non-touch laptops** using hand gesture recognition.
@@ -66,15 +67,12 @@ python main.py
 
 ---
 
-## 📸 Demo
-(Add your demo video / GIF here)
 
----
-
-## 💡 Motivation
+## Motivation
 This project demonstrates how **AI + Computer Vision** can replace traditional hardware interactions and improve accessibility.
 
 ---
 
 ## 👩‍💻 Author
 Gayathri Bhargavi Chinnam
+
